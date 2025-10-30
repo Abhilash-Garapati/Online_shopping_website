@@ -15,7 +15,11 @@ This is a Java-based online shopping project that simulates an e-commerce platfo
 ## Technologies Used
 
 - Java
-- MySQL (or your preferred database)
+- MySQL
+- JSP
+- HTML
+- CSS
+- Java Script
 - JavaFX for the graphical user interface (GUI)
 
 ## Screenshots
@@ -28,4 +32,5 @@ This is a Java-based online shopping project that simulates an e-commerce platfo
 ## Acknowledgments
 
 - Special thanks to [XYZ Online Store](https://www.xyzonlinestore.com) for inspiration.
+
 
